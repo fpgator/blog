@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% if page.title and page.title != "Posts" %}{{ page.title }} - {% endif %}{{ site.title }}</title>
+  <meta name="description" content="{{ page.description | default: site.description }}">
+  <link rel="canonical" href="{{ page.url | absolute_url }}">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/assets/css/style.css">
+  {% feed_meta %}
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="/">FPGAtor <span>blog</span></a>
+    <nav>
+      <a href="/">Posts</a>
+      <a href="https://fpgator.com/ide.html">IDE</a>
+      <a href="https://fpgator.com">fpgator.com</a>
+    </nav>
+  </header>
+  <main>
+    {{ content }}
+  </main>
+  <footer class="site-footer">
+    <span>&copy; FPGAtor &mdash; made by Martin Malý</span>
+    <a href="https://fpgator.com">fpgator.com</a>
+    <a href="https://github.com/fpgator">GitHub</a>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,10 @@
+title: FPGAtor Blog
+description: Notes on building FPGAtor, a browser-based FPGA toolchain for Verilog and VHDL.
+url: https://blog.fpgator.com
+baseurl: ""
+author: Martin Malý
+permalink: /:title/
+markdown: kramdown
+plugins:
+  - jekyll-feed
+  - jekyll-sitemap

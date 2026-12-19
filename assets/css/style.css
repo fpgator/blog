@@ -1,0 +1,101 @@
+:root {
+  --bg: #1e1e1e;
+  --fg: #d4d4d4;
+  --muted: #8a8a8a;
+  --accent: #0e639c;
+  --accent-hover: #1177bb;
+  --border: #333;
+  --card: #252526;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--fg);
+  font: 17px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+}
+
+a { color: var(--accent-hover); text-decoration: none; }
+a:hover { text-decoration: underline; }
+
+.site-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px;
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 28px 20px 20px;
+  border-bottom: 1px solid var(--border);
+}
+.brand { color: var(--fg); font-weight: 700; font-size: 20px; letter-spacing: 0.5px; }
+.brand span { color: var(--muted); font-weight: 400; }
+.site-header nav { display: flex; gap: 18px; font-size: 15px; }
+.site-header nav a { color: var(--muted); }
+.site-header nav a:hover { color: var(--fg); text-decoration: none; }
+
+main { max-width: 720px; margin: 0 auto; padding: 32px 20px 48px; }
+
+h1 { font-size: 32px; line-height: 1.25; margin: 8px 0 16px; }
+h2 { font-size: 23px; margin: 36px 0 12px; }
+h3 { font-size: 19px; margin: 28px 0 10px; }
+
+p { margin: 0 0 16px; }
+ul, ol { margin: 0 0 16px; padding-left: 24px; }
+li { margin-bottom: 6px; }
+
+.meta { color: var(--muted); font-size: 14px; margin: 0 0 8px; }
+
+code {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-size: 0.88em;
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 4px;
+  padding: 1px 5px;
+}
+pre {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  padding: 14px 16px;
+  overflow-x: auto;
+  margin: 0 0 18px;
+}
+pre code { background: none; border: 0; padding: 0; font-size: 14px; }
+
+blockquote {
+  margin: 0 0 16px;
+  padding: 2px 16px;
+  border-left: 3px solid var(--accent);
+  color: var(--muted);
+}
+
+.post-list { list-style: none; padding: 0; margin: 24px 0 0; }
+.post-list li { margin-bottom: 26px; }
+.post-list li > a { font-size: 20px; font-weight: 600; }
+.post-list .meta { margin: 4px 0 0; }
+
+.cta {
+  margin-top: 40px;
+  padding: 14px 16px;
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  font-size: 15px;
+}
+
+.site-footer {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 20px;
+  border-top: 1px solid var(--border);
+  color: var(--muted);
+  font-size: 14px;
+}
