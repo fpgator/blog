@@ -123,6 +123,11 @@ end architecture;
 
 ## The waveforms
 
+<figure>
+  <img src="/assets/img/counter-timing.svg" alt="Timing diagram of the testbench: clk with a 20 ns period, reset released at 25 ns, en high from 25 to 170 ns, and q counting 0 to 8 on each rising edge while en is high">
+  <figcaption>What the testbench drives: reset is released at 25 ns, and q counts 0 to 8 on the eight rising edges while en is high.</figcaption>
+</figure>
+
 The run produces a VCD file that opens in Surfer right in the IDE: add the
 signals you care about (`clk`, `en`, `q`), zoom around the interesting edges.
 The VCD debugger links the waveform back to the source - click a signal value

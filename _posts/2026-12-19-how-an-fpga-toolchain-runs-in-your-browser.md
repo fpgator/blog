@@ -12,6 +12,11 @@ system. I wanted to know whether that whole pipeline could fit into a browser
 tab. FPGAtor is the answer I've been building - a browser-based IDE for
 small FPGAs, and everything below runs inside it.
 
+<figure>
+  <img src="/assets/img/toolchain-pipeline.svg" alt="Two pipelines running in the browser: build (Sources - Yosys, GHDL, nextpnr - Apicula pack - WebUSB to the board) and simulate (VHDL + testbench - NVC - VCD - Surfer)">
+  <figcaption>What runs in the tab: the build pipeline and the simulation pipeline.</figcaption>
+</figure>
+
 ## The pieces
 
 An FPGA build is a chain of transformations:
