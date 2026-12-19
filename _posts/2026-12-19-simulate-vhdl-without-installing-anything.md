@@ -134,6 +134,11 @@ The VCD debugger links the waveform back to the source - click a signal value
 and you land on the line of VHDL that produced it. That is the part I use
 most: no more guessing which `process` drove which transition.
 
+<figure>
+  <img src="/assets/img/sim-surfer.png" alt="The FPGAtor IDE after running the counter testbench: the testbench source in the editor and the Surfer waveform pane below it with clk, reset, en and q traces">
+  <figcaption>A real run of <code>counter_tb</code>: the testbench in the editor, the waveform in Surfer below it.</figcaption>
+</figure>
+
 ## Why this works in a browser
 
 NVC compiled to WASM keeps the simulator's semantics - elaboration, checks,

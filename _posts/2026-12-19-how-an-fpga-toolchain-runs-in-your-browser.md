@@ -91,6 +91,12 @@ make explicitly (loading the page, saving a project).
 
 ## What it is not
 
+<figure>
+  <img src="/assets/img/ide-overview.png" alt="The FPGAtor IDE: file tabs and the Monaco editor with a VHDL counter open, the board picker and build panel on the left, and the waveform pane below">
+  <figcaption>The IDE itself: Monaco editor, board picker and build panel, and the waveform pane - all in one tab.</figcaption>
+</figure>
+
+
 FPGAtor targets *small* FPGAs - the Tang Nano family, Tang Primer boards and
 iCE40 boards like the iCE Sugar. Don't expect to place a large design on a
 big part. It's also still in alpha: the toolchain is solid, the product
