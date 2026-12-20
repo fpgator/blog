@@ -3,6 +3,7 @@ layout: post
 title: Simulate VHDL without installing anything
 description: A counter and a self-checking testbench, simulated with NVC compiled to WebAssembly and debugged in Surfer - all in a browser tab.
 date: 2026-12-19
+image: /assets/img/sim-surfer.png
 tags: vhdl, nvc, simulation, surfer
 ---
 
