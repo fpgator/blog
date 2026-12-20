@@ -82,7 +82,7 @@ figcaption { color: var(--muted); font-size: 14px; margin-top: 8px; }
 .post-list li { display: flex; gap: 16px; align-items: flex-start; margin-bottom: 26px; }
 .post-list li > a, .post-entry > a { font-size: 20px; font-weight: 600; }
 .post-list .meta { margin: 4px 0 0; }
-.thumb { display: block; width: 150px; height: auto; border: 1px solid var(--border); border-radius: 6px; }
+.thumb { display: block; width: 120px; max-width: 120px; height: auto; border: 1px solid var(--border); border-radius: 6px; }
 .thumb-link { flex: 0 0 auto; }
 
 .cta {

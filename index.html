@@ -6,7 +6,7 @@ title: Posts
 <ul class="post-list">
 {% for post in site.posts %}
   <li>
-    {% if post.image %}<a class="thumb-link" href="{{ post.url }}"><img class="thumb" src="{{ post.image }}" alt=""></a>{% endif %}
+    {% if post.image %}<a class="thumb-link" href="{{ post.url }}"><img class="thumb" src="{{ post.image }}" width="120" height="75" alt=""></a>{% endif %}
     <div class="post-entry">
       <a href="{{ post.url }}">{{ post.title }}</a>
       {% if post.description %}<p class="meta">{{ post.description }}</p>{% endif %}
