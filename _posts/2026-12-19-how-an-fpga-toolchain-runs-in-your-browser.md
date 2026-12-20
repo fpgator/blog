@@ -3,7 +3,7 @@ layout: post
 title: How an FPGA toolchain runs in your browser
 description: Yosys, GHDL, nextpnr and friends compiled to WebAssembly - how FPGAtor turns Verilog into a bitstream without installing anything.
 date: 2026-12-19
-image: /assets/img/ide-overview.png
+image: /assets/img/toolchain-pipeline.svg
 tags: wasm, yosys, ghdl, nextpnr, webusb
 ---
 
