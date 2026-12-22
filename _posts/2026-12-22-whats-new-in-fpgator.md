@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "What's new in FPGAtor: iCE40 programming, a simulation debugger and Git in the browser"
+title: "What's new in FPGAtor (December 2026): iCE40 programming, a simulation debugger and Git in the browser"
 description: New in FPGAtor - WebUSB programming for iCE40 boards, an interactive board view, logic-analyzer measurements, Verilator diagnostics, a testbench suite, Git in the IDE and SDC timing.
 date: 2026-12-22
 image: /assets/img/whats-new-dec-2026.svg
