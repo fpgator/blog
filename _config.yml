@@ -1,7 +1,7 @@
 title: FPGAtor Blog
 description: Notes on building FPGAtor, a browser-based FPGA toolchain for Verilog and VHDL.
-url: https://blog.fpgator.com
-baseurl: ""
+url: https://fpgator.com
+baseurl: "/blog"
 author: Martin Malý
 permalink: /:title/
 markdown: kramdown

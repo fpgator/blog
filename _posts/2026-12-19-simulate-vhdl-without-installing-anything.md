@@ -125,7 +125,7 @@ end architecture;
 ## The waveforms
 
 <figure>
-  <img src="/assets/img/counter-timing.svg" alt="Timing diagram of the testbench: clk with a 20 ns period, reset released at 25 ns, en high from 25 to 170 ns, and q counting 0 to 8 on each rising edge while en is high">
+  <img src="{{ '/assets/img/counter-timing.svg' | relative_url }}" alt="Timing diagram of the testbench: clk with a 20 ns period, reset released at 25 ns, en high from 25 to 170 ns, and q counting 0 to 8 on each rising edge while en is high">
   <figcaption>What the testbench drives: reset is released at 25 ns, and q counts 0 to 8 on the eight rising edges while en is high.</figcaption>
 </figure>
 
@@ -136,7 +136,7 @@ and you land on the line of VHDL that produced it. That is the part I use
 most: no more guessing which `process` drove which transition.
 
 <figure>
-  <img src="/assets/img/sim-surfer.png" alt="The FPGAtor IDE after running the counter testbench: the testbench source in the editor and the Surfer waveform pane below it with clk, reset, en and q traces">
+  <img src="{{ '/assets/img/sim-surfer.png' | relative_url }}" alt="The FPGAtor IDE after running the counter testbench: the testbench source in the editor and the Surfer waveform pane below it with clk, reset, en and q traces">
   <figcaption>A real run of <code>counter_tb</code>: the testbench in the editor, the waveform in Surfer below it.</figcaption>
 </figure>
 

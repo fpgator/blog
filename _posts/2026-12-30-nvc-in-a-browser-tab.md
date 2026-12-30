@@ -14,7 +14,7 @@ tab. This post is about how that port actually works, what it cost, and where
 the honest limits are.
 
 <figure>
-  <img src="/assets/img/nvc-wasm-pipeline.svg" alt="Pipeline diagram: VHDL sources and a testbench go into an in-memory filesystem inside a Web Worker where NVC runs analyze, elaborate and run; wave.vcd feeds the Surfer waveform view and the VCD source debugger, while NVC messages go to the Problems panel">
+  <img src="{{ '/assets/img/nvc-wasm-pipeline.svg' | relative_url }}" alt="Pipeline diagram: VHDL sources and a testbench go into an in-memory filesystem inside a Web Worker where NVC runs analyze, elaborate and run; wave.vcd feeds the Surfer waveform view and the VCD source debugger, while NVC messages go to the Problems panel">
   <figcaption>What happens in the tab: NVC runs in a Web Worker, the VCD feeds the waveform view and the debugger, and NVC's messages become Problems entries.</figcaption>
 </figure>
 

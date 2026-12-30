@@ -13,7 +13,7 @@ last batch of commits was a big one, so here is the honest short version of what
 actually changed and what each feature does.
 
 <figure>
-  <img src="/assets/img/whats-new-dec-2026.svg" alt="Diagram of the FPGAtor flow: sources go through the Verilator frontend and Icarus or NVC to a VCD, which feeds waveforms, the debugger, measurements, the board view and the testbench suite; sources also build through Yosys, GHDL and nextpnr to a bitstream programmed over WebUSB or iCELink">
+  <img src="{{ '/assets/img/whats-new-dec-2026.svg' | relative_url }}" alt="Diagram of the FPGAtor flow: sources go through the Verilator frontend and Icarus or NVC to a VCD, which feeds waveforms, the debugger, measurements, the board view and the testbench suite; sources also build through Yosys, GHDL and nextpnr to a bitstream programmed over WebUSB or iCELink">
   <figcaption>What a simulation produces - one VCD - and what now reads it: waveforms, the source debugger, measurements, the board view and the testbench suite.</figcaption>
 </figure>
 

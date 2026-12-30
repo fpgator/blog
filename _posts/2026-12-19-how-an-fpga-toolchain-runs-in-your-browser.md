@@ -14,7 +14,7 @@ tab. FPGAtor is the answer I've been building - a browser-based IDE for
 small FPGAs, and everything below runs inside it.
 
 <figure>
-  <img src="/assets/img/toolchain-pipeline.svg" alt="Two pipelines running in the browser: build (Sources - Yosys, GHDL, nextpnr - Apicula pack - WebUSB to the board) and simulate (VHDL + testbench - NVC - VCD - Surfer)">
+  <img src="{{ '/assets/img/toolchain-pipeline.svg' | relative_url }}" alt="Two pipelines running in the browser: build (Sources - Yosys, GHDL, nextpnr - Apicula pack - WebUSB to the board) and simulate (VHDL + testbench - NVC - VCD - Surfer)">
   <figcaption>What runs in the tab: the build pipeline and the simulation pipeline.</figcaption>
 </figure>
 
@@ -93,7 +93,7 @@ make explicitly (loading the page, saving a project).
 ## What it is not
 
 <figure>
-  <img src="/assets/img/ide-overview.png" alt="The FPGAtor IDE: file tabs and the Monaco editor with a VHDL counter open, the board picker and build panel on the left, and the waveform pane below">
+  <img src="{{ '/assets/img/ide-overview.png' | relative_url }}" alt="The FPGAtor IDE: file tabs and the Monaco editor with a VHDL counter open, the board picker and build panel on the left, and the waveform pane below">
   <figcaption>The IDE itself: Monaco editor, board picker and build panel, and the waveform pane - all in one tab.</figcaption>
 </figure>
 
