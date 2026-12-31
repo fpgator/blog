@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 400" width="960" height="400" role="img" aria-labelledby="sim-title sim-desc">
+  <title id="sim-title">Which simulator runs in the web IDE</title>
+  <desc id="sim-desc">VHDL always runs on NVC. Verilog runs on Icarus Verilog by default. If Verilator is selected, its frontend elaborates and checks the design first, but the simulation still executes on Icarus because Verilator's C++ output cannot be compiled in the browser.</desc>
+  <style>
+    text { font-family: "Cascadia Code", ui-monospace, Menlo, Consolas, monospace; fill: #d4d4d4; }
+    .box { fill: #252526; stroke: #3c3c3c; stroke-width: 1.5; }
+    .title { font-size: 15px; font-weight: 700; fill: #d4d4d4; }
+    .sub { font-size: 13px; fill: #9a9a9a; }
+    .edge { stroke: #4da3ff; stroke-width: 1.8; fill: none; }
+    .edge-muted { stroke: #9a9a9a; stroke-width: 1.5; fill: none; stroke-dasharray: 5 5; }
+    .edge-label { font-size: 12px; fill: #9a9a9a; }
+  </style>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#4da3ff"/>
+    </marker>
+    <marker id="arrow-muted" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#9a9a9a"/>
+    </marker>
+  </defs>
+
+  <!-- row 1: VHDL -->
+  <rect class="box" x="40" y="40" width="220" height="70" rx="8"/>
+  <text class="title" x="150" y="72" text-anchor="middle">VHDL</text>
+  <text class="sub" x="150" y="94" text-anchor="middle">entity + testbench</text>
+  <path class="edge" d="M 260 75 L 320 75" marker-end="url(#arrow)"/>
+  <rect class="box" x="320" y="40" width="600" height="70" rx="8"/>
+  <text class="title" x="620" y="72" text-anchor="middle">NVC</text>
+  <text class="sub" x="620" y="94" text-anchor="middle">always - Verilator simulates Verilog and SystemVerilog only</text>
+
+  <!-- row 2: Verilog default -->
+  <rect class="box" x="40" y="165" width="220" height="70" rx="8"/>
+  <text class="title" x="150" y="197" text-anchor="middle">Verilog</text>
+  <text class="sub" x="150" y="219" text-anchor="middle">default backend</text>
+  <path class="edge" d="M 260 200 L 320 200" marker-end="url(#arrow)"/>
+  <rect class="box" x="320" y="165" width="600" height="70" rx="8"/>
+  <text class="title" x="620" y="197" text-anchor="middle">Icarus Verilog</text>
+  <text class="sub" x="620" y="219" text-anchor="middle">executes the testbench and writes the VCD</text>
+
+  <!-- row 3: Verilator -->
+  <rect class="box" x="40" y="290" width="220" height="70" rx="8"/>
+  <text class="title" x="150" y="322" text-anchor="middle">Verilator</text>
+  <text class="sub" x="150" y="344" text-anchor="middle">picked in the view</text>
+  <path class="edge" d="M 260 325 L 320 325" marker-end="url(#arrow)"/>
+  <rect class="box" x="320" y="290" width="600" height="70" rx="8"/>
+  <text class="title" x="620" y="322" text-anchor="middle">Verilator frontend, then Icarus</text>
+  <text class="sub" x="620" y="344" text-anchor="middle">checks the design first, then Icarus runs the testbench</text>
+</svg>

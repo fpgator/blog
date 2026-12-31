@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 400" width="960" height="400" role="img" aria-labelledby="ide-title ide-desc">
+  <title id="ide-title">What an online HDL IDE contains</title>
+  <desc id="ide-desc">The FPGAtor IDE in a browser tab: a Monaco editor with an HDL language service, a build pipeline with Yosys and nextpnr, simulation with NVC, Icarus and Verilator, WebUSB and iCELink programming, projects with IndexedDB, share links and Git, and an offline mode backed by a Service Worker.</desc>
+  <style>
+    text { font-family: "Cascadia Code", ui-monospace, Menlo, Consolas, monospace; fill: #d4d4d4; }
+    .box { fill: #252526; stroke: #3c3c3c; stroke-width: 1.5; }
+    .title { font-size: 15px; font-weight: 700; fill: #d4d4d4; }
+    .sub { font-size: 13px; fill: #9a9a9a; }
+    .mono { font-size: 14px; }
+    .edge { stroke: #4da3ff; stroke-width: 1.8; fill: none; }
+  </style>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#4da3ff"/>
+    </marker>
+  </defs>
+
+  <!-- center -->
+  <rect class="box" x="340" y="160" width="280" height="120" rx="8"/>
+  <text class="title" x="480" y="205" text-anchor="middle">FPGAtor IDE</text>
+  <text class="sub" x="480" y="227" text-anchor="middle">in a browser tab</text>
+  <text class="mono" x="480" y="253" text-anchor="middle">fpgator.com/ide</text>
+
+  <!-- left column -->
+  <rect class="box" x="40" y="60" width="240" height="80" rx="8"/>
+  <text class="title" x="160" y="93" text-anchor="middle">Editor</text>
+  <text class="sub" x="160" y="115" text-anchor="middle">Monaco + HDL service</text>
+  <path class="edge" d="M 340 170 L 310 170 L 310 100 L 280 100" marker-end="url(#arrow)"/>
+
+  <rect class="box" x="40" y="170" width="240" height="80" rx="8"/>
+  <text class="title" x="160" y="203" text-anchor="middle">Build</text>
+  <text class="sub" x="160" y="225" text-anchor="middle">Yosys &#8594; nextpnr</text>
+  <path class="edge" d="M 340 220 L 280 220" marker-end="url(#arrow)"/>
+
+  <rect class="box" x="40" y="280" width="240" height="80" rx="8"/>
+  <text class="title" x="160" y="313" text-anchor="middle">Simulate</text>
+  <text class="sub" x="160" y="335" text-anchor="middle">NVC &#183; Icarus &#183; Verilator</text>
+  <path class="edge" d="M 340 270 L 310 270 L 310 320 L 280 320" marker-end="url(#arrow)"/>
+
+  <!-- right column -->
+  <rect class="box" x="680" y="60" width="240" height="80" rx="8"/>
+  <text class="title" x="800" y="93" text-anchor="middle">Program</text>
+  <text class="sub" x="800" y="115" text-anchor="middle">WebUSB &#183; iCELink</text>
+  <path class="edge" d="M 620 170 L 650 170 L 650 100 L 680 100" marker-end="url(#arrow)"/>
+
+  <rect class="box" x="680" y="170" width="240" height="80" rx="8"/>
+  <text class="title" x="800" y="203" text-anchor="middle">Projects</text>
+  <text class="sub" x="800" y="225" text-anchor="middle">IndexedDB &#183; share &#183; Git</text>
+  <path class="edge" d="M 620 220 L 680 220" marker-end="url(#arrow)"/>
+
+  <rect class="box" x="680" y="280" width="240" height="80" rx="8"/>
+  <text class="title" x="800" y="313" text-anchor="middle">Offline</text>
+  <text class="sub" x="800" y="335" text-anchor="middle">Service Worker</text>
+  <path class="edge" d="M 620 270 L 650 270 L 650 320 L 680 320" marker-end="url(#arrow)"/>
+</svg>

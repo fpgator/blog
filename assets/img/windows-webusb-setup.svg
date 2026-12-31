@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 400" width="960" height="400" role="img" aria-labelledby="win-title win-desc">
+  <title id="win-title">Programming an FPGA from a Windows PC without installing a toolchain</title>
+  <desc id="win-desc">A Windows PC opens the FPGAtor IDE in a Chrome or Edge tab. WebUSB programming goes through openFPGALoader compiled to WebAssembly to the FPGA board. The one-time setup on Windows is binding WinUSB to the FTDI interface A with Zadig; the UART stays on the FTDI driver so the COM port keeps working.</desc>
+  <style>
+    text { font-family: "Cascadia Code", ui-monospace, Menlo, Consolas, monospace; fill: #d4d4d4; }
+    .box { fill: #252526; stroke: #3c3c3c; stroke-width: 1.5; }
+    .frame { fill: none; stroke: #3c3c3c; stroke-width: 1.5; stroke-dasharray: 6 6; }
+    .title { font-size: 15px; font-weight: 700; fill: #d4d4d4; }
+    .sub { font-size: 13px; fill: #9a9a9a; }
+    .mono { font-size: 14px; }
+    .edge { stroke: #4da3ff; stroke-width: 1.8; fill: none; }
+    .edge-muted { stroke: #9a9a9a; stroke-width: 1.5; fill: none; stroke-dasharray: 5 5; }
+    .edge-label { font-size: 12px; fill: #9a9a9a; }
+    .frame-label { font-size: 13px; fill: #9a9a9a; }
+  </style>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#4da3ff"/>
+    </marker>
+    <marker id="arrow-muted" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#9a9a9a"/>
+    </marker>
+  </defs>
+
+  <rect class="frame" x="20" y="20" width="920" height="360" rx="10"/>
+  <text class="frame-label" x="40" y="48">Windows PC</text>
+
+  <rect class="box" x="40" y="110" width="180" height="80" rx="8"/>
+  <text class="title" x="130" y="143" text-anchor="middle">Windows</text>
+  <text class="sub" x="130" y="165" text-anchor="middle">Chrome or Edge</text>
+
+  <path class="edge" d="M 220 150 L 270 150" marker-end="url(#arrow)"/>
+
+  <rect class="box" x="270" y="110" width="220" height="80" rx="8"/>
+  <text class="title" x="380" y="143" text-anchor="middle">FPGAtor IDE</text>
+  <text class="sub" x="380" y="165" text-anchor="middle">one browser tab</text>
+
+  <path class="edge" d="M 490 150 L 540 150" marker-end="url(#arrow)"/>
+
+  <rect class="box" x="540" y="110" width="200" height="80" rx="8"/>
+  <text class="title" x="640" y="143" text-anchor="middle">WebUSB</text>
+  <text class="sub" x="640" y="165" text-anchor="middle">openFPGALoader WASM</text>
+
+  <path class="edge" d="M 740 150 L 790 150" marker-end="url(#arrow)"/>
+
+  <rect class="box" x="790" y="110" width="130" height="80" rx="8"/>
+  <text class="title" x="855" y="143" text-anchor="middle">FPGA</text>
+  <text class="sub" x="855" y="165" text-anchor="middle">board</text>
+
+  <!-- one-time driver setup -->
+  <rect class="box" x="460" y="290" width="260" height="70" rx="8"/>
+  <text class="title" x="590" y="320" text-anchor="middle">WinUSB via Zadig</text>
+  <text class="sub" x="590" y="342" text-anchor="middle">interface A, one time</text>
+  <path class="edge-muted" d="M 720 325 L 785 325 L 785 230 L 820 230" marker-end="url(#arrow-muted)"/>
+  <text class="edge-label" x="40" y="368">UART / COM port stays on the FTDI driver - only interface A moves to WinUSB</text>
+</svg>

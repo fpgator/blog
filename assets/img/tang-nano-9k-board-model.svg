@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 400" width="960" height="400" role="img" aria-labelledby="tn-title tn-desc">
+  <title id="tn-title">From the Tang Nano 9K board model to a constraint file</title>
+  <desc id="tn-desc">One board model file describes the Tang Nano 9K: a 27 MHz clock on pin 52, six LEDs on pins 10, 11, 13, 14, 15 and 16, a reset button on pin 4, UART on pins 17 and 18, and 4 MB of configuration flash. The constraintsFor function renders the .cst constraint file from that model for the ports the design uses, and the same model drives nextpnr and the programming step.</desc>
+  <style>
+    text { font-family: "Cascadia Code", ui-monospace, Menlo, Consolas, monospace; fill: #d4d4d4; }
+    .box { fill: #252526; stroke: #3c3c3c; stroke-width: 1.5; }
+    .title { font-size: 15px; font-weight: 700; fill: #d4d4d4; }
+    .sub { font-size: 13px; fill: #9a9a9a; }
+    .mono { font-size: 14px; }
+    .edge { stroke: #4da3ff; stroke-width: 1.8; fill: none; }
+  </style>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#4da3ff"/>
+    </marker>
+  </defs>
+
+  <!-- left column: flow -->
+  <rect class="box" x="40" y="30" width="280" height="64" rx="8"/>
+  <text class="title" x="180" y="58" text-anchor="middle">Board model</text>
+  <text class="sub" x="180" y="80" text-anchor="middle">web/lib/boards/tangnano9k.mjs</text>
+  <path class="edge" d="M 180 94 L 180 120" marker-end="url(#arrow)"/>
+
+  <rect class="box" x="40" y="120" width="280" height="64" rx="8"/>
+  <text class="title" x="180" y="148" text-anchor="middle">constraintsFor(board, ports)</text>
+  <text class="sub" x="180" y="170" text-anchor="middle">only the ports the design uses</text>
+  <path class="edge" d="M 180 184 L 180 210" marker-end="url(#arrow)"/>
+
+  <rect class="box" x="40" y="210" width="280" height="64" rx="8"/>
+  <text class="title" x="180" y="238" text-anchor="middle">.cst constraint file</text>
+  <text class="sub" x="180" y="260" text-anchor="middle">Gowin pin constraints</text>
+  <path class="edge" d="M 180 274 L 180 300" marker-end="url(#arrow)"/>
+
+  <rect class="box" x="40" y="300" width="280" height="64" rx="8"/>
+  <text class="title" x="180" y="328" text-anchor="middle">nextpnr + gowin_pack</text>
+  <text class="sub" x="180" y="350" text-anchor="middle">bitstream for the board</text>
+
+  <!-- right: board facts -->
+  <rect class="box" x="380" y="30" width="540" height="334" rx="8"/>
+  <text class="title" x="400" y="60">Tang Nano 9K &#183; GW1N(R)-9C</text>
+  <text class="mono" x="400" y="94">clock</text>
+  <text class="sub" x="560" y="94">27 MHz oscillator &#8594; pin 52</text>
+  <text class="mono" x="400" y="122">leds</text>
+  <text class="sub" x="560" y="122">6 LEDs &#8594; pins 10 11 13 14 15 16</text>
+  <text class="mono" x="400" y="150">reset</text>
+  <text class="sub" x="560" y="150">button &#8594; pin 4</text>
+  <text class="mono" x="400" y="178">uart</text>
+  <text class="sub" x="560" y="178">tx pin 17 &#183; rx pin 18</text>
+  <text class="mono" x="400" y="206">flash</text>
+  <text class="sub" x="560" y="206">4 MB configuration flash</text>
+  <text class="mono" x="400" y="234">device</text>
+  <text class="sub" x="560" y="234">GW1NR-LV9QN88PC6/I5</text>
+  <text class="mono" x="400" y="262">program</text>
+  <text class="sub" x="560" y="262">SRAM and flash writes via WebUSB</text>
+  <text class="mono" x="400" y="290">idcode</text>
+  <text class="sub" x="560" y="290">0x0100481b, checked before writing</text>
+  <text class="sub" x="400" y="330">One file per board under web/lib/boards/ - pins, clock and board</text>
+  <text class="sub" x="400" y="350">resources in one place, no hand-maintained pin lists.</text>
+</svg>
