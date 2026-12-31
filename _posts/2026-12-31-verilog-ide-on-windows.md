@@ -21,7 +21,7 @@ project-wide rename, snippets and a project search. The toolchain behind it -
 Yosys for synthesis, nextpnr for place and route, NVC and Icarus Verilog for
 simulation - is compiled to WebAssembly and runs in the same tab. I walk
 through the whole feature set in
-{{ '/what-an-online-hdl-ide-gives-you/' | relative_url }}.
+[What an online HDL IDE actually gives you]({{ '/what-an-online-hdl-ide-gives-you/' | relative_url }}).
 
 ## The one install Windows still needs
 
@@ -52,7 +52,7 @@ Edge.
 You do not need hardware for most of the workflow. Edit, lint, simulate, watch
 the waveform in Surfer, synthesize and place & route all happen in the tab.
 The board only enters at the last step - and
-{{ '/tang-nano-9k-board-model/' | relative_url }} shows how one pin model file
+[Tang Nano 9K in the browser]({{ '/tang-nano-9k-board-model/' | relative_url }}) shows how one pin model file
 drives the constraint file and the programmer.
 
 ## Offline, after one download

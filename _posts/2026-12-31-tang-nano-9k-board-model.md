@@ -58,8 +58,8 @@ with the board before writing, and a mismatch asks for confirmation instead of
 silently writing something wrong.
 
 If this is your first time programming from Windows, the one-time WinUSB step
-is described in {{ '/verilog-ide-on-windows/' | relative_url }}, and
-{{ '/blink-an-led-on-your-fpga-from-zero/' | relative_url }} walks through a
+is described in [A Verilog IDE on Windows without installing anything]({{ '/verilog-ide-on-windows/' | relative_url }}), and
+[Blink an LED on your FPGA, from zero]({{ '/blink-an-led-on-your-fpga-from-zero/' | relative_url }}) walks through a
 complete first project on a Tang Nano.
 
 ## Why this matters

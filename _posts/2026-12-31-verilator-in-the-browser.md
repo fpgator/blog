@@ -78,7 +78,7 @@ Verilator speed. What you get is a real Verilator check and an Icarus
 simulation, which is the honest maximum with the current toolchain.
 
 The practical side - which backend to pick for what - is in
-{{ '/which-simulator-runs-in-the-web-ide/' | relative_url }}, and the wider
+[Icarus, Verilator or NVC: which simulator runs in the web IDE]({{ '/which-simulator-runs-in-the-web-ide/' | relative_url }}), and the wider
 toolchain picture is in
-{{ '/how-an-fpga-toolchain-runs-in-your-browser/' | relative_url }}. Try it at
+[How an FPGA toolchain runs in your browser]({{ '/how-an-fpga-toolchain-runs-in-your-browser/' | relative_url }}). Try it at
 [fpgator.com/ide](https://fpgator.com/ide).

@@ -19,8 +19,8 @@ the view shows the VHDL options: the VHDL standard, the stop time and
 generics. NVC's messages become Problems entries and editor markers, and the
 VCD it writes goes through the same waveform and debugger pipeline as a
 Verilog run. I wrote about how that port works in
-{{ '/nvc-in-a-browser-tab/' | relative_url }} and about the practical side in
-{{ '/simulate-vhdl-without-installing-anything/' | relative_url }}.
+[NVC in a browser tab]({{ '/nvc-in-a-browser-tab/' | relative_url }}) and about the practical side in
+[Simulate VHDL without installing anything]({{ '/simulate-vhdl-without-installing-anything/' | relative_url }}).
 
 ## Verilog runs on Icarus Verilog by default
 
@@ -39,7 +39,7 @@ the browser, so the simulation runs on Icarus Verilog."
 
 That is not a missing flag. I explain the whole decision, including why
 compiling Verilator's output in WASM is blocked, in
-{{ '/verilator-in-the-browser/' | relative_url }}.
+[Verilator in the browser: frontend, yes - simulator, no]({{ '/verilator-in-the-browser/' | relative_url }}).
 
 If the Verilator frontend is not staged in a given toolchain build, the
 selector falls back to Icarus and tells you why instead of silently ignoring

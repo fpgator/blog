@@ -48,7 +48,7 @@ supported boards, and simulation runs NVC (VHDL) or Icarus Verilog (Verilog)
 with Verilator's frontend available for checking. The VCD output goes to the
 Surfer waveform view and the VCD source debugger. Which simulator you get is
 its own story:
-{{ '/which-simulator-runs-in-the-web-ide/' | relative_url }}.
+[Icarus, Verilator or NVC: which simulator runs in the web IDE]({{ '/which-simulator-runs-in-the-web-ide/' | relative_url }}).
 
 ## Projects that don't need a server
 
@@ -62,7 +62,7 @@ configured.
 The Upload view programs real hardware: WebUSB through openFPGALoader for
 Gowin and iCE40 boards, or the iCELink mass-storage path on iCE40. On Windows
 that first USB programming needs a WinUSB driver on the programmer interface -
-details in {{ '/verilog-ide-on-windows/' | relative_url }}.
+details in [A Verilog IDE on Windows without installing anything]({{ '/verilog-ide-on-windows/' | relative_url }}).
 
 ## Offline mode
 
