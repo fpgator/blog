@@ -23,8 +23,8 @@ the clock, the LEDs, buttons, UART pins, the flash size and which write
 targets the programmer offers. `constraintsFor(board, ports)` renders the
 constraint file from that model - a `.pcf` for iCE40 boards, a `.cst` for
 Gowin - and only for the ports your design uses. I showed that mechanism on a
-single board in {{ '/tang-nano-9k-board-model/' | relative_url }}; this post
-is the fleet view.
+single board in [Tang Nano 9K in the browser]({{ '/tang-nano-9k-board-model/' | relative_url }});
+this post is the fleet view.
 
 ## The fleet, as declared
 
@@ -103,7 +103,8 @@ all - the numbers are not scattered across prose and screenshots, they are in
 nine files that a script can read. And they are: the board pages under
 fpgator.com/boards/ are generated, not maintained by hand.
 
-If you are picking a first board, {{ '/blink-an-led-on-your-fpga-from-zero/' | relative_url }}
+If you are picking a first board, [Blink an LED on your FPGA, from zero]({{ '/blink-an-led-on-your-fpga-from-zero/' | relative_url }})
 walks through a complete project, and if you are on Windows,
-{{ '/verilog-ide-on-windows/' | relative_url }} covers the one driver step
-before programming works. All nine boards are in [fpgator.com/ide](https://fpgator.com/ide).
+[A Verilog IDE on Windows without installing anything]({{ '/verilog-ide-on-windows/' | relative_url }})
+covers the one driver step before programming works. All nine boards are in
+[fpgator.com/ide](https://fpgator.com/ide).
