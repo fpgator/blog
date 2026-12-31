@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 470" width="960" height="470" role="img" aria-label="Clock frequency on the board (MHz)">
+  <title>Clock frequency on the board (MHz)</title>
+  <style>
+    text { font-family: "Cascadia Code", ui-monospace, Menlo, Consolas, monospace; fill: #d4d4d4; }
+    .t { font-size: 16px; font-weight: 700; }
+    .lbl { font-size: 13px; fill: #9a9a9a; }
+    .val { font-size: 13px; fill: #d4d4d4; }
+    .note { font-size: 12px; fill: #9a9a9a; }
+    .bar { fill: #4da3ff; }
+    .axis { stroke: #3c3c3c; stroke-width: 1.5; }
+  </style>
+  <text class="t" x="20" y="34">Clock frequency on the board (MHz)</text>
+  <line class="axis" x1="230" y1="56" x2="230" y2="432"/>
+  <text class="lbl" x="212" y="85" text-anchor="end">Olimex iCE40HX8K-EVB</text>
+  <rect class="bar" x="230" y="69" width="630.0" height="22" rx="3"/>
+  <text class="val" x="870.0" y="85">100 MHz</text>
+  <text class="lbl" x="212" y="127" text-anchor="end">Tang Primer 25K (Dock)</text>
+  <rect class="bar" x="230" y="111" width="315.0" height="22" rx="3"/>
+  <text class="val" x="555.0" y="127">50 MHz</text>
+  <text class="lbl" x="212" y="169" text-anchor="end">Tang Nano 1K</text>
+  <rect class="bar" x="230" y="153" width="170.1" height="22" rx="3"/>
+  <text class="val" x="410.1" y="169">27 MHz</text>
+  <text class="lbl" x="212" y="211" text-anchor="end">Tang Nano 4K</text>
+  <rect class="bar" x="230" y="195" width="170.1" height="22" rx="3"/>
+  <text class="val" x="410.1" y="211">27 MHz</text>
+  <text class="lbl" x="212" y="253" text-anchor="end">Tang Nano 9K</text>
+  <rect class="bar" x="230" y="237" width="170.1" height="22" rx="3"/>
+  <text class="val" x="410.1" y="253">27 MHz</text>
+  <text class="lbl" x="212" y="295" text-anchor="end">Tang Nano 20K</text>
+  <rect class="bar" x="230" y="279" width="170.1" height="22" rx="3"/>
+  <text class="val" x="410.1" y="295">27 MHz</text>
+  <text class="lbl" x="212" y="337" text-anchor="end">Tang Primer 20K (Dock)</text>
+  <rect class="bar" x="230" y="321" width="170.1" height="22" rx="3"/>
+  <text class="val" x="410.1" y="337">27 MHz</text>
+  <text class="lbl" x="212" y="379" text-anchor="end">iCESugar (iCE40UP5K)</text>
+  <rect class="bar" x="230" y="363" width="75.6" height="22" rx="3"/>
+  <text class="val" x="315.6" y="379">12 MHz</text>
+  <text class="lbl" x="212" y="421" text-anchor="end">Olimex GateMateA1-EVB</text>
+  <rect class="bar" x="230" y="405" width="63.0" height="22" rx="3"/>
+  <text class="val" x="303.0" y="421">10 MHz</text>
+  <text class="note" x="20" y="454">Data: web/lib/boards/*.mjs in the FPGAtor repository</text>
+</svg>
